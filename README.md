@@ -1,4 +1,4 @@
-# 🖱️ 漫步者 G3M Pro 网页驱动（非官方实验版）
+# 🖱️ 漫步者 G3M Pro 网页驱动
 
 ![WebHID](https://img.shields.io/badge/API-WebHID-blue)
 ![Browser](https://img.shields.io/badge/Browser-Chrome%20%7C%20Edge-success)
